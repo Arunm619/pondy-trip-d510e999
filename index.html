@@ -269,7 +269,7 @@ footer{padding:26px 0 40px;color:var(--muted);font-size:13px}
 
 <header class="wrap hero">
   <h1>Pondicherry, 27 – 29 Dec</h1>
-  <p>🚗 A slow road trip for the three of you: 🌊 evening walks on the Promenade, 🏖️ sandcastles at Eden Beach, 🎂 a second birthday on Monday the 28th, and 🌳 Auroville on the way home. Every day keeps her afternoon nap at the hotel. Tap any stop to open it in Google Maps.</p>
+  <p>🚗 A slow road trip for the three of you from SRM: 🦜 parrots to feed at Garuda Park, 🌊 evening walks on the Promenade, 🏖️ sandcastles at Eden Beach, 🎂 a second birthday on Monday the 28th, and 🌳 Auroville on the way back to SRM. Every day keeps her afternoon nap at the hotel. Tap any stop to open it in Google Maps.</p>
   <div class="count" id="count" hidden></div>
   <div class="journey" id="journey" aria-label="Route"></div>
 </header>
@@ -337,13 +337,15 @@ const istDate = () => istNow().toISOString().slice(0, 10);
 
 /* ---------- journey + nav ---------- */
 const journey = [
-  {emo:"🏙️", code:"BLR", name:"Bengaluru", tag:"Sun 27 · 06:00", t:"road"},
-  {leg:"🚗", label:"~310 km<br>6–7 h"},
-  {emo:"🏖️", code:"PDY", name:"Pondicherry", tag:"2 nights", t:"sea"},
-  {leg:"🎂", label:"Mon 28<br>2nd birthday"},
-  {emo:"🌳", code:"AUV", name:"Auroville", tag:"Tue 29 · morning", t:"auro"},
-  {leg:"🚗", label:"~6 h<br>nap in car"},
-  {emo:"🏠", code:"BLR", name:"Home", tag:"Tue 29 · ~20:00", t:"road"}
+  {emo:"🏙️", code:"BLR", name:"Bengaluru", tag:"Fri 25", t:"road"},
+  {leg:"🚗", label:"Pick her up<br>at SRM"},
+  {emo:"🌾", code:"SRM", name:"SRM Agri College", tag:"Sun 27 · 08:30", t:"road"},
+  {leg:"🚗", label:"~110 km<br>2–2½ h"},
+  {emo:"🦜", code:"GRD", name:"Garuda Park", tag:"Sun 27 · 10:30", t:"auro"},
+  {leg:"🏖️", label:"2 nights"},
+  {emo:"🎂", code:"PDY", name:"Pondicherry", tag:"Mon 28 · birthday", t:"bday"},
+  {leg:"🌳", label:"Tue 29<br>Auroville"},
+  {emo:"🌾", code:"SRM", name:"Back to SRM", tag:"Tue 29 · ~16:00", t:"road"}
 ];
 document.getElementById("journey").innerHTML = journey.map(n => n.leg
   ? `<div class="jl"><div class="ln"><span>${n.leg}</span></div><small>${n.label}</small></div>`
@@ -366,22 +368,23 @@ document.getElementById("jump").innerHTML = SECS.map(([id, e, t]) => `<a href="#
 const refField = (key, label, fixed) => fixed
   ? `<div class="ref"><label>${label}</label><b>${fixed}</b><button type="button" class="copy" data-copy="${esc(fixed)}">${ic("copy")}<span>Copy</span></button></div>`
   : `<div class="ref"><label for="n-${key}">${label}</label><input id="n-${key}" data-note="${key}" placeholder="Add a note" autocomplete="off" value="${esc(notes[key] || "")}"></div>`;
+const SRM = "SRM College of Agricultural Sciences, Baburayanpettai";
 document.getElementById("roadList").innerHTML = `
-  <div class="callout"><span class="ce">🚗</span><p><b>Assumed: driving from Bengaluru in your own car</b> (the hotel includes free parking). Going by bus, train or cab instead? Write it in the notes below and the day plans still work: just shift the arrival time.</p></div>
+  <div class="callout soft" style="${st("road")}"><span class="ce">🌾</span><p><b>Fri 25:</b> Bengaluru → SRM Agri College to collect her. <b>Sat 26:</b> at SRM. The trip starts from there on Sunday morning and ends back there on Tuesday afternoon. Distances from SRM are approximate: check Google Maps the night before.</p></div>
   ${[
-    {d:"Sun 27 Dec", from:"Bengaluru", to:"Pondicherry", dep:"06:00", arr:"~13:00", km:"~310 km",
-     route:"Hosur → Krishnagiri → Tiruvannamalai → Villupuram → Pondicherry", q:HOTEL,
-     tips:["Leave at 6 in her pyjamas: she’ll likely sleep the first 2 hours.","Breakfast and clean toilets at A2B Krishnagiri on the highway (~1 h 45 m in).","Stop every 2 hours for 15 minutes: diaper, snack, stretch.","Keep the car seat on the shaded side; carry a window sunshade."]},
-    {d:"Tue 29 Dec", from:"Auroville", to:"Bengaluru", dep:"~13:30", arr:"~20:00", km:"~320 km",
-     route:"Auroville → Tindivanam → Tiruvannamalai → Krishnagiri → Bengaluru", q:"Bengaluru",
-     tips:["Leave right after lunch so the first 2 hours are her nap.","Tea and snack stop around Tiruvannamalai (~16:00).","Dinner on the road around Krishnagiri, or pack it from Auroville Bakery.","Year-end traffic into Bengaluru after 18:00: budget an extra hour."]}
+    {d:"Sun 27 Dec", from:"SRM", to:"Pondicherry", dep:"08:30", arr:"~10:30 Garuda Park", km:"~110 km · 2–2½ h",
+     route:"GST Road south → Tindivanam → Pondicherry (Garuda Park is on the way in, off Ousteri Lake Road)", q:"Garruda Park Pathukkannu Pondicherry", fq:SRM,
+     tips:["Breakfast at SRM first, so there’s no meal stop on the road.","One 10-minute stop around Tindivanam: diaper, water, stretch.","Go straight to Garuda Park while she’s fresh and before the midday heat, then to the hotel.","Keep the car seat on the shaded side; carry a window sunshade."]},
+    {d:"Tue 29 Dec", from:"Auroville", to:"SRM", dep:"~13:30", arr:"~15:30–16:00", km:"~100 km · 2 h",
+     route:"Auroville → Tindivanam → GST Road north → Baburayanpettai", q:SRM, fq:"Auroville Visitors Centre",
+     tips:["Leave right after lunch: she should nap most of the way.","Year-end traffic on GST Road can be slow near Tindivanam; carry snacks and water.","Bread and cookies from Auroville Bakery for the car."]}
   ].map((r, i) => `<div class="ticket" style="${st("road")}">
     <div class="eyebrow"><span>${r.d}</span><span class="cd">${r.km}</span></div>
     <div class="legline">${r.from} <span aria-hidden="true">→</span> ${r.to} <span class="tm">${r.dep} – ${r.arr}</span></div>
     <div class="pills"><span class="pill hl">🛣️ ${r.route}</span></div>
     <div class="tnote"><ul>${r.tips.map(t => `<li>${t}</li>`).join("")}</ul></div>
     ${refField("road" + i, "Notes")}
-    <div class="links">${chip(dir(r.q), "Directions")}</div>
+    <div class="links">${chip("https://www.google.com/maps/dir/?api=1&origin=" + encodeURIComponent(r.fq) + "&destination=" + encodeURIComponent(r.q), "Directions")}</div>
   </div>`).join("")}`;
 
 /* ---------- stay ---------- */
@@ -397,7 +400,7 @@ document.getElementById("stayList").innerHTML = `<div class="ticket" style="${st
   ${refField("bookingId", "Agoda booking ID")}
   <div class="tnote"><b style="color:var(--ink)">Call the hotel before you leave and ask for:</b><ul>
     <li>A baby cot (or bed rails) in the suite, and a kettle for bottles</li>
-    <li>Early check-in on Sunday (you arrive ~13:00), and late check-out on Tuesday</li>
+    <li>Early check-in on Sunday (you arrive ~12:30, after Garuda Park), and late check-out on Tuesday</li>
     <li>A quiet room away from the lift and road, for naps</li>
     <li>Whether they can set up a small birthday decoration in the room on the night of the 27th</li>
   </ul></div>
@@ -456,19 +459,21 @@ const loadWx = () => {
 /* ---------- days ---------- */
 // stop: [time, emoji, title, detail, maps query, flags]  flags: "nap" | "alt"
 const days = [
-  {d:"Sun 27 Dec", t:"road", tag:"Drive + first beach evening", date:"2026-12-27",
-   sum:"Early start while she sleeps, lunch in town, check in and nap, then a car-free sunset stroll on the Promenade.",
-   rhythm:[["rd",7],["rf",1],["rs",2.5],["rp",3.5],["rf",1]],
-   todo:[["Load the car seat, stroller and snack bag the night before"],["Pyjamas on, carry her straight to the car at 6"],["Ask at reception: cot, kettle, birthday decoration for tonight"],["Put up the balloons after she sleeps 🎈"]],
+  {d:"Sun 27 Dec", t:"road", tag:"SRM → bird park → beach evening", date:"2026-12-27",
+   sum:"Breakfast at SRM, a 2-hour drive, parrots and guinea pigs at Garuda Park, check in and nap, then a car-free sunset stroll on the Promenade.",
+   rhythm:[["rd",2.5],["rp",2],["rf",1],["rs",2.5],["rp",3],["rf",1]],
+   todo:[["Call Garuda Park on Saturday to confirm Sunday timings"],["Load the car seat, stroller and snack bag on Saturday night"],["Ask at reception: cot, kettle, birthday decoration for tonight"],["Put up the balloons after she sleeps 🎈"]],
    stops:[
-    ["06:00","🚗","Leave Bengaluru","She sleeps the first stretch. Hosur road before the traffic.","Hosur Road Bengaluru"],
-    ["07:45","🍳","Breakfast: A2B, Krishnagiri","Idli, dosa and clean toilets on the highway. Diaper change and a run around.","Adyar Ananda Bhavan Krishnagiri"],
-    ["10:15","🛑","Stretch stop near Tiruvannamalai","15 minutes: snack, water, change. Don’t detour into town; it’s busy.","Tiruvannamalai bypass"],
-    ["12:45","🍛","Lunch: Surguru, Mission Street","Quick South Indian vegetarian; easy, soft food for her.","Surguru Restaurant Mission Street Pondicherry"],
-    ["13:45","🏨","Check in at RKN Grand","Unpack the nap kit first: blackout, white noise, her blanket.",HOTEL],
-    ["14:00","😴","Nap","Everyone rests. 2 hours of quiet after the drive.",HOTEL,"nap"],
-    ["16:30","🌳","Bharathi Park","Shady park with lawns and the white Aayi Mandapam. Room to run after the car.","Bharathi Park Pondicherry"],
-    ["17:30","🌊","Promenade Beach walk","Goubert Avenue is closed to vehicles in the evening, so the stroller rolls freely. Gandhi statue, the old lighthouse, sea breeze. Watch for rocks: no going in the water here.","Promenade Beach Pondicherry Gandhi Statue"],
+    ["07:30","🍳","Breakfast at SRM","Fed and changed before the drive.",SRM],
+    ["08:30","🚗","Leave SRM Agri College","GST Road south towards Tindivanam, ~2 hours.",SRM],
+    ["09:30","🛑","Quick stop near Tindivanam","10 minutes: diaper, water, stretch.","Tindivanam"],
+    ["10:30","🦜","Garuda Park, Pathukkannu","The bird park from Lekha’s video: feed parrots by hand, hold guinea pigs, see ostriches, geese and an aquarium. Covered aviaries; carry water and wipes. Timings aren’t published: call ahead.","Garruda Park Pathukkannu Pondicherry"],
+    ["10:30","🎢","Plan B: Pogoland, next door","Pools and kiddie rides; under-3s enter free. Reviews are mixed, so look before paying. Listed 10:00–18:00.","Pogo Land Pondicherry Vazhudavoor Road","alt"],
+    ["12:30","🍛","Lunch: Surguru, Mission Street","Quick South Indian vegetarian; soft food for her.","Surguru Restaurant Mission Street Pondicherry"],
+    ["13:30","🏨","Check in at RKN Grand","Unpack the nap kit first: blackout, white noise, her blanket.",HOTEL],
+    ["14:00","😴","Nap","Two hours of quiet after the morning.",HOTEL,"nap"],
+    ["16:30","🌳","Bharathi Park","Shady park with a play area, lawns and the white Aayi Mandapam. In the video too.","Bharathi Park Pondicherry"],
+    ["17:30","🌊","Promenade (Rock Beach) walk","Goubert Avenue is closed to vehicles in the evening, so the stroller rolls freely. Gandhi statue, old lighthouse, sea breeze. Rocks only: no going in the water.","Promenade Beach Pondicherry Gandhi Statue"],
     ["18:30","🍦","Early dinner by the sea","Le Café on the Promenade, then gelato at GMT across the road.","Le Cafe Beach Road Pondicherry"],
     ["19:30","🛏️","Back to the hotel, bedtime","Auto from the Promenade (~8 min). Then decorate the room for the morning.",HOTEL]
    ]},
@@ -480,7 +485,7 @@ const days = [
     ["07:00","🎈","Birthday wake-up","Balloons and the banner are already up. Gift at breakfast, video call with the grandparents.",HOTEL],
     ["08:00","🍳","Hotel breakfast","Included in the booking.",HOTEL],
     ["09:00","🏖️","Eden Beach, Chinna Veerampattinam","Blue Flag beach: clean sand, toilets, lifeguards. Bucket and spade, ankle-deep splashing only: the waves are strong. Back by 11:30, before the midday sun.","Eden Beach Chinna Veerampattinam Pondicherry"],
-    ["09:00","⛵","Plan B: Paradise Beach by boat","10-minute boat from Chunnambar Boat House. Fun, but queues can be long in the holiday week; check for a child-size life jacket.","Chunnambar Boat House Pondicherry","alt"],
+    ["09:00","⛵","Plan B: Paradise Beach by boat","10-minute boat from Chunnambar Boat House. Queues can be long in the holiday week; check for a child-size life jacket. Pondy Ocean Park, from the video, is right next door: a toddler paddle-boat pool and boat rides.","Chunnambar Boat House Pondicherry","alt"],
     ["12:00","🥞","Lunch: Café des Arts","Garden café in White Town: crêpes, sandwiches, juices. Collect the cake from Zuka nearby on the way.","Cafe des Arts Pondicherry"],
     ["13:30","😴","Nap","The big one. 2–2½ hours so she enjoys her evening.",HOTEL,"nap"],
     ["16:30","🎂","Cake cutting in the suite","Candles, “Happy birthday”, lots of photos. Rested child, soft light.",HOTEL],
@@ -489,9 +494,9 @@ const days = [
     ["18:30","🍽️","Birthday dinner","Villa Shanti, Coromandel Café or Palais de Mahé. Book ahead: it’s peak season.","Villa Shanti Pondicherry"],
     ["20:00","🛏️","Bedtime","Happy, tired, two years old.",HOTEL]
    ]},
-  {d:"Tue 29 Dec", t:"auro", tag:"Auroville + drive home", date:"2026-12-29",
-   sum:"A slow breakfast, check out, a stroller walk to the Matrimandir viewpoint, pizza under the trees, then home while she naps.",
-   rhythm:[["rp",2],["rf",1],["rp",2],["rf",1],["rd",6.5]],
+  {d:"Tue 29 Dec", t:"auro", tag:"Auroville + back to SRM", date:"2026-12-29",
+   sum:"A slow breakfast, check out, a stroller walk to the Matrimandir viewpoint, pizza under the trees, then back to SRM while she naps.",
+   rhythm:[["rp",2],["rf",1],["rp",2],["rf",1],["rd",2.5]],
    todo:[["Check the room: chargers, her blanket, the bottle brush"],["Ask for late check-out if you want a slower morning"],["Settle the ₹500 cleaning fee"],["Buy bread and cookies at Auroville Bakery for the road"]],
    stops:[
     ["06:20","🌅","Optional: sunrise on the Promenade","Only if she’s up early. The sun comes up out of the sea.","Promenade Beach Pondicherry","alt"],
@@ -501,8 +506,8 @@ const days = [
     ["11:00","🟠","Walk to the Matrimandir viewpoint","About 1 km each way on a paved, shaded path: easy with the stroller. Children can see the golden dome from the viewing point; the inner chamber is not for young children.","Matrimandir Viewing Point Auroville"],
     ["11:00","☔","Plan B if it’s pouring","Skip the viewpoint walk: browse the covered Visitors Centre boutiques and café, have an early lunch and start home sooner. Late-December showers usually pass quickly.","Auroville Visitors Centre","alt"],
     ["12:30","🍕","Lunch: Tanto Pizzeria","Wood-fired pizza in a big garden; space for her to roam.","Tanto Pizzeria Auroville"],
-    ["13:30","🚗","Drive home","She naps the first 2 hours. Stop around Tiruvannamalai for tea, Krishnagiri for dinner.","Bengaluru"],
-    ["20:00","🏠","Home","Bath, bed, birthday photos on the TV tomorrow.","Bengaluru"]
+    ["13:30","🚗","Drive back to SRM","~2 hours via Tindivanam; she naps most of the way.",SRM],
+    ["15:30","🌾","Back at SRM","Tea, a bath and birthday photos for the family.",SRM]
    ]}
 ];
 const RLEG = [["rd","var(--road)","Drive"],["rp","var(--c)","Out and about"],["rs","#4A4E7A","Nap"],["rf","var(--ville)","Meals"]];
@@ -538,14 +543,19 @@ renderWx(false); loadWx();
 // [emoji, name, when/best time, note, tags(good)|tags(warn), maps query, status]
 const places = {
   town:{name:"In town", t:"ville", items:[
-    ["🌊","Promenade Beach (Rock Beach)","Evenings 17:00–19:00 · free","1.5 km sea-front boulevard, closed to vehicles in the evening. Gandhi statue, old lighthouse, war memorial. Smooth for the stroller; rocks only, no sand or swimming.",["Stroller ✓","Car-free evenings","Breezy"],["No sand","Crowded on holidays"],"Promenade Beach Pondicherry","Day 1 & 2"],
-    ["🌳","Bharathi Park","Any time, best 16:30–18:00 · free","Big shady park in the heart of White Town with lawns, paths and the Aayi Mandapam monument. Perfect for running off energy.",["Shade","Stroller ✓","Lawns to run"],[],"Bharathi Park Pondicherry","Day 1"],
+    ["🌊","Promenade Beach (Rock Beach)","Evenings 17:00–19:00 · free","1.5 km sea-front boulevard, closed to vehicles in the evening. Gandhi statue, old lighthouse, war memorial. Smooth for the stroller; rocks only, no sand or swimming.",["📺 In the video","Stroller ✓","Car-free evenings","Breezy"],["No sand","Crowded on holidays"],"Promenade Beach Pondicherry","Day 1 & 2"],
+    ["🌳","Bharathi Park","Any time, best 16:30–18:00 · free","Big shady park in the heart of White Town with lawns, paths and the Aayi Mandapam monument. Perfect for running off energy.",["📺 In the video","Shade","Stroller ✓","Lawns to run"],[],"Bharathi Park Pondicherry","Day 1"],
     ["🌿","Botanical Garden","Mornings · small entry fee","Old French garden near the bus stand. A little toy train runs on some days: ask at the gate. Shaded, quiet, 6 minutes from the hotel.",["Shade","Toy train (some days)","Near hotel"],["Check timings"],"Botanical Garden Pondicherry","Spare"],
-    ["🏘️","White Town walk","16:45–17:30 for photos","Yellow walls, bougainvillea, the French Institute and colonial villas. Narrow footpaths: carrier is easier than the stroller in places.",["Photo spot"],["Narrow footpaths"],"White Town Pondicherry","Day 2"],
-    ["⛪","Sacred Heart Basilica","Christmas week · free","Gothic church with stained glass, decorated for Christmas. A short look-in: babies are fine, keep it quiet inside.",["Christmas lights"],["Keep quiet inside"],"Sacred Heart Basilica Pondicherry","Optional"]
+    ["🏘️","White Town walk","16:45–17:30 for photos","Yellow walls, bougainvillea, the French Institute and colonial villas. Narrow footpaths: carrier is easier than the stroller in places.",["📺 In the video","Photo spot"],["Narrow footpaths"],"White Town Pondicherry","Day 2"],
+    ["⛪","Sacred Heart Basilica","Christmas week · free","Gothic church with stained glass, decorated for Christmas. A short look-in: babies are fine, keep it quiet inside.",["📺 In the video","Christmas lights"],["Keep quiet inside"],"Sacred Heart Basilica Pondicherry","Optional"]
+  ]},
+  kids:{name:"Kids’ parks", t:"bday", items:[
+    ["🦜","Garuda Park (bird park)","Mornings · call for timings and tickets","The bird and animal park Lekha liked in the video. Feed parrots by hand, hold guinea pigs, see ostriches, geese and fish. On Ousteri Lake Road, ~25 minutes west of the hotel.",["📺 In the video","Hands-on with animals","Covered aviaries"],["Timings not published: call ahead"],"Garruda Park Pathukkannu Pondicherry","Day 1"],
+    ["🎢","Pogoland Water & Amusement Park","Listed 10:00–18:00 · under-3s free","Next to Garuda Park: pools, rain dance, slides and kiddie rides. Mixed reviews on upkeep, so look around before buying tickets. Phone listed as 084899 43473.",["📺 In the video","Kiddie rides","Pool"],["Mixed reviews","Sunday hours unclear"],"Pogo Land Pondicherry Vazhudavoor Road","Plan B"],
+    ["🚤","Pondy Ocean Park","~9:00–18:00 · per-activity tickets","By the Chunnambar backwaters, south of town. Mostly water sports for adults; for her, the paddle-boat pool and a gentle boat ride with a life jacket.",["📺 In the video","Paddle-boat pool"],["Most rides not for toddlers"],"Pondy Ocean Park Edayarpalayam","Plan B"]
   ]},
   beach:{name:"Sand beaches", t:"sea", items:[
-    ["🏖️","Eden Beach","9:00–11:30 · free","Blue Flag-certified beach at Chinna Veerampattinam, 20 minutes south. Clean sand, toilets, changing rooms, lifeguards. The best sandcastle beach for a toddler.",["Clean sand","Toilets","Lifeguards"],["Strong waves: ankle-deep only"],"Eden Beach Chinna Veerampattinam","Day 2"],
+    ["🏖️","Eden Beach","9:00–11:30 · free","Blue Flag-certified beach at Chinna Veerampattinam, 20 minutes south. Clean sand, toilets, changing rooms, lifeguards. The best sandcastle beach for a toddler.",["📺 In the video","Clean sand","Toilets","Lifeguards"],["Strong waves: ankle-deep only"],"Eden Beach Chinna Veerampattinam","Day 2"],
     ["⛵","Paradise Beach","Go at opening · boat fee","A short boat across the backwaters from Chunnambar Boat House to a wide sandy beach. Lovely, but the ticket queue can take an hour in the holiday week.",["Boat ride","Wide sand"],["Long queues","Ask for a kids’ life jacket"],"Chunnambar Boat House Pondicherry","Plan B"],
     ["🏄","Serenity Beach","Early morning","North of town at Kottakuppam: sand, surfers and cafés. Rough sea and patchy facilities; nice for a coffee and a look.",["Sand","Cafés nearby"],["Rough sea","Few toilets"],"Serenity Beach Pondicherry","Optional"]
   ]},
@@ -602,9 +612,13 @@ const FAR = [
   ["🏄","Serenity Beach","7 km","20 min","N","Serenity Beach Pondicherry"],
   ["⛵","Chunnambar Boat House","8 km","20 min","S","Chunnambar Boat House Pondicherry"],
   ["🏖️","Eden Beach","9 km","20 min","S","Eden Beach Chinna Veerampattinam"],
+  ["🚤","Pondy Ocean Park","8 km","20 min","S","Pondy Ocean Park Edayarpalayam"],
   ["🦆","Ousteri Lake","10 km","25 min","W","Ousteri Lake Pondicherry"],
+  ["🦜","Garuda Park (bird park)","11 km","25 min","W","Garruda Park Pathukkannu Pondicherry"],
+  ["🎢","Pogoland","11 km","25 min","W","Pogo Land Pondicherry Vazhudavoor Road"],
   ["🏥","PIMS hospital, Kalapet","10 km","25 min","N","Pondicherry Institute of Medical Sciences"],
-  ["🟠","Auroville Visitors Centre","12 km","30 min","N","Auroville Visitors Centre"]
+  ["🟠","Auroville Visitors Centre","12 km","30 min","N","Auroville Visitors Centre"],
+  ["🌾","SRM Agri College, Baburayanpettai","~110 km","2–2½ h","N",SRM]
 ];
 document.getElementById("farList").innerHTML = `<ul class="stops far" style="${st("sea")}">${FAR.map(f => `<li><a class="row" href="${dir(f[5])}" target="_blank" rel="noopener">
   <span class="km">${f[2]}<small>${f[3]}</small></span><span class="k">${f[0]}</span><span class="n">${f[1]}<span class="dirtag">${f[4]}</span></span><span class="go">${ic("ext")}</span></a></li>`).join("")}</ul>`;
@@ -638,34 +652,36 @@ document.getElementById("helpList").innerHTML = `
 const BUDGET = [
   ["RKN Grand, 2 nights, Premium Suite","Paid on Agoda. Breakfast, parking and water included.",null,"ok"],
   ["Cleaning fee","Pay at the hotel.",500,"todo"],
-  ["Fuel","~720 km round trip with local drives, ~14 km/l.",5200,"est"],
-  ["Tolls","Both ways.",1000,"est"],
+  ["Fuel","SRM ↔ Pondy (~210 km) + local drives (~100 km), ~14 km/l. Bengaluru ↔ SRM not included.",2300,"est"],
+  ["Tolls","GST Road, both ways.",400,"est"],
   ["Autos and parking in White Town","",600,"est"],
   ["Meals and snacks","Lunches, dinners, coffee; breakfast is included.",6000,"est"],
   ["Birthday cake","½ kg from Zuka or Baker Street.",1500,"est"],
   ["Birthday dinner","",3000,"est"],
   ["Decorations and a small gift","",1000,"est"],
-  ["Gelato, beach and boat extras","",800,"est"],
+  ["Garuda Park and extras","Bird park tickets, gelato, beach odds and ends.",1500,"est"],
   ["Souvenirs and shopping","",2000,"est"],
   ["Buffer","Medicines, a missed item, a late checkout.",2000,"est"]
 ];
 const tot = BUDGET.reduce((a, b) => a + (b[2] || 0), 0);
 document.getElementById("budgetList").innerHTML = `<div class="bcard">${BUDGET.map(([l, d, a, s]) => `<div class="brow st-${s === "ok" ? "ok" : s === "todo" ? "todo" : "est"}"><span class="l">${l}</span>${d ? `<span class="d">${d}</span>` : ""}
   <span class="a">${a == null ? "—" : inr(a)}<span class="bst ${s}">${s === "ok" ? "Paid" : s === "todo" ? "To pay" : "Estimate"}</span></span></div>`).join("")}</div>
-  <div class="grand"><span class="l">Still to spend</span><span class="a">~${inr(tot)}</span><span class="d">Everything except the hotel, which is already paid. Rough figures; fuel at ~₹103 a litre.</span></div>`;
+  <div class="grand"><span class="l">Still to spend</span><span class="a">~${inr(tot)}</span><span class="d">Everything except the hotel, which is already paid. Rough figures; fuel at ~₹103 a litre. Bengaluru ↔ SRM fuel is extra.</span></div>`;
 
 /* ---------- to do ---------- */
 const TODO = [
-  ["Before Sat 26 Dec", "Free cancellation ends on the 26th", [
+  ["Before Fri 25 Dec", "Before you leave Bengaluru for SRM · free cancellation ends on the 26th", [
     ["Call RKN Grand","Cot, kettle, quiet room, early check-in, birthday decoration. Save their number above."],
     ["Order the birthday cake","Zuka or Baker Street, ½ kg, pick-up Mon 28 around 12:00."],
     ["Book the birthday dinner","18:30 on Mon 28, garden or courtyard, mention it’s a 2nd birthday."],
-    ["Get the car ready","Tyres, AC, FASTag balance, fuel the night before."],
+    ["Get the car ready","Tyres, AC, FASTag balance."],
+    ["Pack the baby kit","Some of her things are already at SRM; pack what isn’t."],
     ["Buy balloons, a banner, a “2” candle and a small gift",""],
     ["Download offline Google Maps for Pondicherry and the route",""]
   ]],
-  ["Sat 26 Dec", "Pack day", [
-    ["Pack the baby kit","Use the checklist above."],
+  ["Sat 26 Dec", "At SRM", [
+    ["Call Garuda Park","Confirm Sunday opening time and ticket price."],
+    ["Fill fuel for the drive to Pondy",""],
     ["Fit the car seat and load the stroller",""],
     ["Pack a separate car bag","Diapers, wipes, snacks, water, a change of clothes, her toy."],
     ["Carry the lead guest’s photo ID with address","The hotel needs it at check-in; it must match the booking name."]
