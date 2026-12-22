@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pondicherry, 27 – 29 Dec</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mitr:wght@400;500;600;700&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F7F6F2; --surface:#FFFFFF; --ink:#1F2B2E; --muted:#5E6B6D; --line:#E2E0D8;
+  --sea:#0B7FA3; --sea-soft:#DDF0F7;
+  --ville:#B7791F; --ville-soft:#FBF0DA;
+  --bday:#C2417A; --bday-soft:#FBE3EE;
+  --auro:#2E8B57; --auro-soft:#E0F2E8;
+  --road:#5B5FC7; --road-soft:#E9E9FB;
+  --ok:#0F7F6B; --ok-soft:#DDF3EE; --todo:#B4500E; --todo-soft:#FCEBDD;
+  --on-c:#FFFFFF; --focus:#1E6FD9;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    color-scheme:dark;
+    --bg:#121A1C; --surface:#1A2527; --ink:#E9EEEC; --muted:#9DB0AE; --line:#2A3A3C;
+    --sea:#6CCBEA; --sea-soft:#0F2C36; --ville:#F0C46A; --ville-soft:#33270F;
+    --bday:#F08BB6; --bday-soft:#3A1726; --auro:#6FD19C; --auro-soft:#13301F;
+    --road:#AEB0F5; --road-soft:#22234A;
+    --ok:#52C7AC; --ok-soft:#123329; --todo:#F2A066; --todo-soft:#36251A;
+    --on-c:#121A1C; --focus:#7FB2FF;
+  }
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px);scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 "Sarabun",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cg fill='none' stroke='rgb(120,135,135)' stroke-opacity='.10' stroke-width='1.2'%3E%3Cpath d='M0 20q9-7 18 0t18 0t18 0t18 0'/%3E%3Cpath d='M0 56q9-7 18 0t18 0t18 0t18 0'/%3E%3Ccircle cx='54' cy='38' r='3'/%3E%3Ccircle cx='18' cy='38' r='1.5'/%3E%3C/g%3E%3C/svg%3E") 0 0/72px 72px,
+    radial-gradient(1000px 560px at -5% -10%, color-mix(in srgb, var(--ville) 26%, transparent), transparent 65%),
+    radial-gradient(900px 520px at 105% 0%, color-mix(in srgb, var(--sea) 30%, transparent), transparent 65%),
+    radial-gradient(1000px 620px at 50% 115%, color-mix(in srgb, var(--bday) 18%, transparent), transparent 65%),
+    linear-gradient(180deg, color-mix(in srgb, var(--ville-soft) 60%, var(--bg)) 0%, var(--bg) 45%, color-mix(in srgb, var(--sea-soft) 50%, var(--bg)) 100%)}
+a{color:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:6px}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+h1,h2,h3{font-family:"Mitr","Sarabun",system-ui,sans-serif;margin:0;line-height:1.1}
+svg.i{width:18px;height:18px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+.hero{padding-top:36px;padding-bottom:20px}
+.hero h1{font-size:clamp(38px,9.5vw,64px);font-weight:700;letter-spacing:-.02em}
+.hero p{margin:10px 0 0;color:var(--muted);max-width:56ch}
+.count{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:7px 14px;border-radius:999px;background:var(--bday);color:#fff;font-weight:700;font-size:14px}
+
+.jump{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb, var(--bg) 82%, transparent);-webkit-backdrop-filter:blur(12px) saturate(1.2);backdrop-filter:blur(12px) saturate(1.2);box-shadow:inset 0 -3px 0 var(--ok)}
+.jump .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:8px;scrollbar-width:none}
+.jump .wrap::-webkit-scrollbar{display:none}
+.jump a{flex:none;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:3px;min-width:66px;padding:8px 8px 9px;text-decoration:none;font-weight:600;font-size:12px;line-height:1.1;color:var(--muted);white-space:nowrap;border-radius:16px 16px 0 0;background:color-mix(in srgb, var(--ink) 5%, transparent);border:1px solid color-mix(in srgb, var(--ink) 7%, transparent);border-bottom:0;margin-top:6px;transition:background .2s,color .2s,margin .2s,padding .2s}
+.jump a .ji{font-size:25px;line-height:1;display:block;filter:drop-shadow(0 2px 2px rgba(0,0,0,.18));transition:transform .2s}
+.jump a:hover{color:var(--ink);background:color-mix(in srgb, var(--ink) 9%, transparent)}
+.jump a[aria-current="true"]{margin-top:0;padding-top:12px;color:#fff;background:linear-gradient(180deg, color-mix(in srgb, var(--ok) 78%, #fff), var(--ok));border-color:var(--ok)}
+.jump a[aria-current="true"] .ji{transform:translateY(-2px) scale(1.12)}
+@media (prefers-color-scheme:dark){.jump a[aria-current="true"]{color:#121A1C}}
+
+section{padding:30px 0 6px}
+section > h2,.sechead h2{font-size:26px;font-weight:700;margin-bottom:14px}
+.sechead{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.sechead h2{margin-bottom:14px}
+.wxnote{font-size:14px;color:var(--muted);margin:-6px 0 16px}
+
+/* Journey strip */
+.journey{display:flex;align-items:flex-start;overflow-x:auto;padding:6px 18px 14px;margin:26px -18px 0;scrollbar-width:thin}
+.jn{flex:none;width:86px;text-align:center}
+.jn .emo{font-size:24px;line-height:24px;height:24px;margin:0 auto 8px}
+.jn b{display:block;font:700 18px/1.1 "Mitr",system-ui,sans-serif}
+.jn small{display:block;font-size:12px;color:var(--muted);line-height:1.3}
+.jn .nt{display:inline-block;margin-top:5px;font-size:11px;font-weight:700;padding:2px 7px;border-radius:999px;background:var(--cs);color:var(--c);white-space:nowrap}
+.jl{flex:1 0 70px;display:block;text-align:center;padding:0 2px;align-self:flex-start;margin-top:4px}
+.jl .ln{position:relative;height:34px;display:flex;align-items:center;justify-content:center}
+.jl .ln::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:2px dashed var(--line)}
+.jl .ln span{position:relative;font-size:16px;width:32px;height:32px;display:grid;place-items:center;border-radius:50%;background:var(--surface);border:1px solid var(--line)}
+.jl small{display:block;font-size:12px;color:var(--muted);line-height:1.35}
+
+/* Cards */
+.cards{display:grid;gap:14px}
+.callout{display:flex;gap:12px;align-items:flex-start;background:var(--todo-soft);border-radius:14px;padding:14px 16px;margin-bottom:12px}
+.callout .ce{font-size:22px;line-height:1}
+.callout p{margin:0;font-size:15px}
+.callout.soft{background:var(--cs,var(--sea-soft))}
+.ticket{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 12px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 24px 22px}
+.ticket>*{min-width:0}
+.eyebrow{grid-column:1/-1;display:flex;align-items:center;gap:8px 12px;flex-wrap:wrap;margin:-20px -24px 6px;padding:12px 24px;border-radius:15px 15px 0 0;background:var(--cs);color:var(--c);font-size:14px;font-weight:700;border-bottom:1px solid var(--line)}
+.eyebrow .cd{font-weight:600;padding:2px 10px;border-radius:999px;background:var(--surface);color:var(--ink);border:1px solid var(--line)}
+.legline{grid-column:1/-1;display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;font:700 22px "Mitr",system-ui,sans-serif}
+.legline .tm{font:600 15px "Sarabun",system-ui,sans-serif;color:var(--muted)}
+.pills{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:4px 11px;border-radius:999px;background:var(--bg);border:1px solid var(--line);font-size:13.5px;font-weight:500;font-variant-numeric:tabular-nums}
+.pill b{font-weight:700}
+.pill.hl{background:var(--cs);border-color:transparent;color:var(--c);font-weight:700}
+.tnote{grid-column:1/-1;font-size:14px;color:var(--muted)}
+.tnote ul{margin:4px 0 0;padding-left:18px}
+.status{align-self:start;display:inline-block;font-size:12px;font-weight:600;padding:5px 12px;border-radius:999px;white-space:nowrap}
+.status.ok{background:var(--ok-soft);color:var(--ok)}
+.status.todo{background:var(--todo-soft);color:var(--todo)}
+.links{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.chip{display:inline-flex;align-items:center;gap:6px;font:600 13px "Sarabun",system-ui,sans-serif;padding:5px 10px;border-radius:999px;text-decoration:none;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.chip svg{width:15px;height:15px}
+.cta{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px;text-decoration:none;background:var(--c);color:var(--on-c);border:1px solid var(--c)}
+.ref{grid-column:1/-1;display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.ref label{font-size:13px;color:var(--muted)}
+.ref b{font-size:16px;letter-spacing:.06em;user-select:all}
+.ref input{flex:1 1 160px;max-width:280px;font:600 14px "Sarabun",system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px dashed var(--line);border-radius:8px;padding:6px 10px}
+.ref input:not(:placeholder-shown){border-style:solid;border-color:var(--c)}
+.copy{display:inline-flex;align-items:center;gap:5px;font:600 12px "Sarabun",system-ui,sans-serif;padding:5px 10px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.copy svg{width:14px;height:14px}
+.copy.done{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.pay{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;padding:10px 12px;border-radius:10px;background:var(--todo-soft);color:var(--todo)}
+.pay b{font:700 18px "Mitr",system-ui,sans-serif}
+.pay span{font-size:13px}
+.pay.paid{background:var(--ok-soft);color:var(--ok)}
+
+/* Place/food cards */
+.place{display:grid;grid-template-columns:auto 1fr auto;gap:4px 14px;align-items:start;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.place .ico{grid-row:1/5;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--cs);font-size:24px}
+.place h3{font-size:18px;font-weight:600}
+.place .when{grid-column:2/4;color:var(--muted);font-size:14px}
+.place .note{grid-column:2/4;font-size:14.5px}
+.place .links{grid-column:2/4}
+.vibes{grid-column:2/4;display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+.vibes i{font-style:normal;font-weight:500;font-size:12px;line-height:1;padding:5px 8px;border-radius:999px;background:var(--bg);border:1px solid var(--line);white-space:nowrap}
+.vibes i.good{background:var(--ok-soft);border-color:transparent;color:var(--ok);font-weight:600}
+.vibes i.warn{background:var(--todo-soft);border-color:transparent;color:var(--todo);font-weight:600}
+.vdot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#22A35A;margin-left:6px;vertical-align:2px;box-shadow:0 0 0 2px var(--surface)}
+.legend{margin:-6px 0 12px;font-size:13px;color:var(--muted)}
+.ptabs{display:flex;gap:8px;margin-bottom:12px;overflow-x:auto;scrollbar-width:none}
+.ptabs::-webkit-scrollbar{display:none}
+.ptab{flex:1 0 auto;display:flex;flex-direction:column;align-items:center;gap:2px;font:700 15px "Sarabun",system-ui,sans-serif;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.ptab small{font-weight:500;font-size:12px;color:var(--muted)}
+.ptab[aria-selected="true"]{background:var(--c);border-color:var(--c);color:var(--on-c)}
+.ptab[aria-selected="true"] small{color:var(--on-c);opacity:.85}
+
+/* Weather strip */
+.wxstrip{display:flex;gap:8px;overflow-x:auto;padding:2px 0 16px}
+.wxd{flex:1 0 96px;display:flex;flex-direction:column;align-items:center;gap:5px;padding:12px 6px;background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--c);border-radius:14px;text-decoration:none}
+.wxd .dn{font-size:12px;font-weight:700;color:var(--muted);white-space:nowrap}
+.wxd .we{font-size:30px;line-height:1}
+.wxd .hl b{font:700 19px "Mitr",system-ui,sans-serif}
+.wxd .hl span{font-size:14px;color:var(--muted)}
+.wxd .rp{font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--cs);color:var(--c);white-space:nowrap}
+.wxd .sun{font-size:11.5px;color:var(--muted);white-space:nowrap}
+.src{font-size:10px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;padding:2px 6px;border-radius:4px;border:1px dashed var(--line);color:var(--muted)}
+.src.fc{border-style:solid;border-color:var(--ok);color:var(--ok)}
+
+/* Day cards */
+.day{margin:0 0 22px;border-left:3px solid var(--c);padding-left:16px}
+.dayhead{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:4px;cursor:pointer}
+.dayhead h3{font-size:24px;font-weight:700}
+.city{font-size:13px;font-weight:600;padding:3px 9px;border-radius:999px;background:var(--cs);color:var(--c)}
+.dwx{font-size:14px;font-weight:600;color:var(--muted)}
+.dtog{margin-left:auto;align-self:center;width:36px;height:36px;display:grid;place-items:center;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;padding:0}
+.dtog svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
+.day.open .dtog svg{transform:rotate(180deg)}
+.daysum{color:var(--muted);margin:0 0 10px;font-size:15px;cursor:pointer}
+.day:not(.open) .dbody{display:none}
+.rhythm{display:flex;height:12px;border-radius:999px;overflow:hidden;margin:0 0 6px;background:var(--line)}
+.rhythm i{display:block;height:100%}
+.rhythm .rd{background:var(--road)} .rhythm .rp{background:var(--c)} .rhythm .rn{background:#9AA6C8} .rhythm .rs{background:#4A4E7A} .rhythm .rf{background:var(--ville)}
+.rleg{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;color:var(--muted);margin:0 0 12px}
+.rleg span::before{content:"";display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:5px;vertical-align:-1px;background:var(--k)}
+.stops{list-style:none;margin:0;padding:0;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.stops li + li{border-top:1px solid var(--line)}
+.stops .row{display:grid;grid-template-columns:62px 26px 1fr 18px;gap:10px;align-items:start;padding:12px 14px;text-decoration:none}
+a.row:hover{background:var(--bg)}
+.stops .t{font-size:13px;font-weight:600;color:var(--muted);padding-top:2px;font-variant-numeric:tabular-nums}
+.stops .k{font-size:18px;line-height:1.2}
+.stops .n{font-weight:600}
+.stops .d{display:block;font-weight:400;font-size:14px;color:var(--muted)}
+.stops .go{color:var(--muted);padding-top:2px}
+.stops .go svg{width:16px;height:16px}
+.stops li.nap{background:color-mix(in srgb, #9AA6C8 14%, var(--surface))}
+.stops li.alt .row{opacity:.85}
+.stops li.alt .t::after{content:"Plan B";display:block;font-size:10.5px;font-weight:700;color:var(--todo)}
+.dtodo{background:var(--cs);border-radius:14px;padding:12px 14px 6px;margin:0 0 12px}
+.dtodo summary{display:flex;align-items:center;gap:8px;cursor:pointer;list-style:none;font:600 16px "Mitr","Sarabun",sans-serif;color:var(--c)}
+.dtodo summary::-webkit-details-marker{display:none}
+.dtodo summary::after{content:"▾";margin-left:auto;transition:transform .2s}
+.dtodo[open] summary{margin-bottom:8px}
+.dtodo[open] summary::after{transform:rotate(180deg)}
+.dtodo ul{list-style:none;margin:0;padding:0}
+.dtodo label{display:flex;gap:10px;align-items:flex-start;padding:6px 0;cursor:pointer;font-size:15px}
+.dtodo input{width:18px;height:18px;margin:2px 0 0;flex:none;accent-color:var(--c)}
+.dtodo input:checked + span{text-decoration:line-through;opacity:.6}
+
+/* Birthday */
+.bday{background:linear-gradient(135deg, var(--bday-soft), color-mix(in srgb, var(--ville-soft) 70%, var(--surface)));border:1px solid color-mix(in srgb, var(--bday) 30%, var(--line));border-radius:18px;padding:20px 22px;position:relative;overflow:hidden}
+.bday::after{content:"🎈";position:absolute;right:14px;top:6px;font-size:54px;opacity:.85;transform:rotate(12deg)}
+.bday h3{font-size:22px;font-weight:700;color:var(--bday);padding-right:60px}
+.bday .bname{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:10px 0 4px;font-size:14px;color:var(--muted)}
+.bday .bname input{font:600 15px "Sarabun",system-ui,sans-serif;padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);max-width:200px}
+.bgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-top:14px}
+.bcol{background:var(--surface);border-radius:14px;padding:12px 14px;border:1px solid var(--line)}
+.bcol b{display:block;font-family:"Mitr","Sarabun",sans-serif;font-weight:600;margin-bottom:4px}
+.bcol p{margin:0;font-size:14px;color:var(--muted)}
+.bcol ul{margin:0;padding-left:18px;font-size:14px;color:var(--muted)}
+
+/* Checklists */
+.todo{list-style:none;margin:0;padding:0;background:var(--surface);border:1px solid var(--line);border-radius:14px}
+.todo li + li{border-top:1px solid var(--line)}
+.todo li{display:flex;align-items:center;gap:10px;padding-right:14px}
+.todo li.tphase{display:block;border:0;padding:18px 4px 4px;background:var(--bg)}
+.todo li.tphase:first-child{padding-top:4px}
+.todo li.tphase + li{border-top:0}
+.todo li.tphase b{display:block;font:600 16px "Mitr","Sarabun",sans-serif}
+.todo li.tphase span{font-size:13px;color:var(--muted)}
+.todo label{flex:1;display:flex;gap:12px;align-items:flex-start;padding:11px 14px;cursor:pointer}
+.todo input{width:20px;height:20px;margin:1px 0 0;accent-color:var(--ok);flex:none}
+.todo .x{display:block;font-size:13.5px;color:var(--muted)}
+.todo input:checked + span .n{text-decoration:line-through;color:var(--muted)}
+.progress{display:flex;align-items:center;gap:10px;margin:-4px 0 12px;font-size:13px;color:var(--muted)}
+.progress .bar{flex:1;max-width:220px;height:8px;border-radius:999px;background:var(--line);overflow:hidden}
+.progress .bar i{display:block;height:100%;background:var(--ok);transition:width .3s}
+.cols2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;align-items:start}
+
+/* Budget */
+.bcard{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.brow{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:10px 16px;border-top:1px solid var(--line)}
+.brow:first-child{border-top:0}
+.brow .l{font-weight:600}
+.brow .d{grid-column:1;font-size:13px;color:var(--muted)}
+.brow .a{grid-row:1/3;grid-column:2;align-self:center;text-align:right;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bst{display:block;width:max-content;margin:4px 0 0 auto;font:700 11px "Sarabun",system-ui,sans-serif;padding:2px 8px;border-radius:999px}
+.bst.ok{background:var(--ok-soft);color:var(--ok)} .bst.todo{background:var(--todo-soft);color:var(--todo)} .bst.est{background:var(--bg);color:var(--muted);border:1px dashed var(--line)}
+.brow.st-ok{box-shadow:inset 4px 0 0 var(--ok)} .brow.st-todo{box-shadow:inset 4px 0 0 var(--todo)}
+.grand{display:grid;grid-template-columns:1fr auto;gap:4px 16px;align-items:center;background:var(--ink);color:var(--bg);border-radius:14px;padding:16px;margin-top:12px}
+.grand .l{font:700 18px "Mitr",system-ui,sans-serif}
+.grand .a{font:700 26px "Mitr",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.grand .d{grid-column:1/-1;font-size:13px;opacity:.8}
+
+/* Distances */
+.far .row{grid-template-columns:70px 26px 1fr 18px}
+.far .km{font-size:13px;font-weight:700;color:var(--c);padding-top:2px;font-variant-numeric:tabular-nums}
+.far .km small{display:block;font-weight:500;color:var(--muted)}
+.dirtag{font-size:11px;font-weight:700;padding:1px 7px;border-radius:999px;margin-left:6px;vertical-align:1px;background:var(--bg);border:1px solid var(--line);color:var(--muted)}
+
+/* Docs */
+.doc{display:flex;align-items:center;gap:10px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);text-decoration:none}
+.doc:hover{border-color:var(--muted)}
+.doc .di{font-size:22px}
+.doc .dt{display:flex;flex-direction:column;min-width:0;flex:1}
+.doc .dt b{font-size:14.5px;font-weight:600}
+.doc .dt small{font-size:12.5px;color:var(--muted)}
+.doc .do{font-size:12.5px;font-weight:600;color:var(--bday);white-space:nowrap}
+footer{padding:26px 0 40px;color:var(--muted);font-size:13px}
+
+@media (max-width:480px){
+  .stops .row{grid-template-columns:54px 22px 1fr 14px;gap:8px;padding:12px}
+  .ticket{padding:16px 14px 18px}.eyebrow{margin:-16px -14px 6px;padding:10px 14px}
+  .legline{font-size:19px}
+  .place{grid-template-columns:auto 1fr;padding:14px}
+  .place .status{grid-column:2;justify-self:start}
+  .place .when,.place .note,.place .links,.vibes{grid-column:1/-1}
+}
+</style>
+</head>
+<body>
+
+<header class="wrap hero">
+  <h1>Pondicherry, 27 – 29 Dec</h1>
+  <p>🚗 A slow road trip for the three of you: 🌊 evening walks on the Promenade, 🏖️ sandcastles at Eden Beach, 🎂 a second birthday on Monday the 28th, and 🌳 Auroville on the way home. Every day keeps her afternoon nap at the hotel. Tap any stop to open it in Google Maps.</p>
+  <div class="count" id="count" hidden></div>
+  <div class="journey" id="journey" aria-label="Route"></div>
+</header>
+
+<nav class="jump" aria-label="Jump to section"><div class="wrap" id="jump"></div></nav>
+
+<main class="wrap">
+  <section id="road"><h2>Getting there</h2><div class="cards" id="roadList"></div></section>
+  <section id="stay"><h2>Stay</h2><div class="cards" id="stayList"></div></section>
+  <section id="bday"><h2>Birthday</h2><div id="bdayBox"></div></section>
+  <section id="days"><div class="sechead"><h2>Day by day</h2><button type="button" class="chip" id="dayAll">Expand all</button></div>
+    <p class="wxnote" id="wxNote">Typical late-December weather until the live forecast loads.</p><div class="wxstrip" id="wxStrip"></div><div id="dayList"></div></section>
+  <section id="places"><h2>Places for a toddler</h2><p class="wxnote">Picked for a 2-year-old: short drives, shade, toilets, room to run. Rock Beach (the Promenade) has no sand and no swimming; take her to Eden or Paradise for sand.</p><div class="ptabs" role="tablist" id="ptabs"></div><div class="cards" id="plist" role="tabpanel"></div></section>
+  <section id="food"><h2>Food</h2><p class="legend"><span class="vdot" aria-hidden="true"></span> Good vegetarian choice &nbsp;·&nbsp; ask for a high chair when you arrive; not every café has one.</p><div class="ptabs" role="tablist" id="ftabs"></div><div class="cards" id="flist" role="tabpanel"></div></section>
+  <section id="far"><h2>How far from the hotel</h2><p class="wxnote">Rough drive times from RKN Grand on Anna Salai, outside the Christmas–New Year traffic peak. Add 10–15 minutes in White Town in the evenings.</p><div id="farList"></div></section>
+  <section id="kit"><h2>Baby kit</h2><p class="wxnote">Tick as you pack. Saved in this browser.</p><div class="progress" id="kitProg"></div><div class="cols2" id="kitList"></div><button type="button" class="chip" id="kitReset" style="margin-top:12px">Untick everything</button></section>
+  <section id="help"><h2>If she’s unwell</h2><div class="cards" id="helpList"></div></section>
+  <section id="budget"><h2>Budget</h2><p class="wxnote">The hotel is already paid on Agoda. Everything else is a rough estimate for the three days.</p><div id="budgetList"></div></section>
+  <section id="todo"><h2>Still to do</h2><div class="progress" id="todoProg"></div><ul class="todo" id="todoList"></ul></section>
+  <section id="docs"><h2>Documents</h2><p class="wxnote">Saved next to this page in the docs folder. Show the confirmation and the lead guest’s photo ID with address at check-in.</p><div class="cards" id="docList"></div></section>
+  <footer>Ticks and notes are saved in this browser only. This page lives on your Mac and isn’t published anywhere. Timings and prices are best guesses: confirm opening hours on the day, especially in the busy Christmas–New Year week.</footer>
+</main>
+
+<script>
+/* ---------- helpers ---------- */
+const ICONS = {
+  map:'<path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',
+  ext:'<path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/>',
+  copy:'<rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a1 1 0 0 1 1-1h10"/>',
+  phone:'<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/>',
+  chev:'<path d="m6 9 6 6 6-6"/>'
+};
+const ic = n => `<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${ICONS[n]}</svg>`;
+const esc = s => String(s).replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;");
+const maps = q => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q);
+const dir = q => "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(q);
+const inr = n => "₹" + n.toLocaleString("en-IN");
+const load = k => { try { return JSON.parse(localStorage.getItem(k) || "{}") || {}; } catch (e) { return {}; } };
+const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+const ticks = load("pdy-ticks");
+const notes = load("pdy-notes");
+const chip = (href, label, icon = "map") => `<a class="chip" href="${href}" target="_blank" rel="noopener">${ic(icon)}${label}</a>`;
+const T = {
+  road:{c:"var(--road)", cs:"var(--road-soft)"}, sea:{c:"var(--sea)", cs:"var(--sea-soft)"},
+  ville:{c:"var(--ville)", cs:"var(--ville-soft)"}, bday:{c:"var(--bday)", cs:"var(--bday-soft)"},
+  auro:{c:"var(--auro)", cs:"var(--auro-soft)"}
+};
+const st = k => `--c:${T[k].c};--cs:${T[k].cs}`;
+const HOTEL = "RKN Grand Hotel, 76A 78 Anna Salai, Pondicherry 605001";
+const istNow = () => new Date(Date.now() + 5.5 * 3600e3);
+const istDate = () => istNow().toISOString().slice(0, 10);
+
+/* ---------- countdown ---------- */
+(() => {
+  const el = document.getElementById("count");
+  const name = () => (notes.kid || "").trim();
+  const draw = () => {
+    const days = Math.round((Date.parse("2026-12-28") - Date.parse(istDate())) / 864e5);
+    const who = name() ? name() + "’s" : "Her";
+    el.hidden = days < -1;
+    el.textContent = days > 1 ? `🎂 ${who} 2nd birthday in ${days} days` : days === 1 ? `🎂 ${who} 2nd birthday is tomorrow!` : days === 0 ? `🎉 Happy 2nd birthday${name() ? ", " + name() : ""}!` : `🎂 What a birthday that was`;
+  };
+  draw(); window.drawCount = draw;
+})();
+
+/* ---------- journey + nav ---------- */
+const journey = [
+  {emo:"🏙️", code:"BLR", name:"Bengaluru", tag:"Sun 27 · 06:00", t:"road"},
+  {leg:"🚗", label:"~310 km<br>6–7 h"},
+  {emo:"🏖️", code:"PDY", name:"Pondicherry", tag:"2 nights", t:"sea"},
+  {leg:"🎂", label:"Mon 28<br>2nd birthday"},
+  {emo:"🌳", code:"AUV", name:"Auroville", tag:"Tue 29 · morning", t:"auro"},
+  {leg:"🚗", label:"~6 h<br>nap in car"},
+  {emo:"🏠", code:"BLR", name:"Home", tag:"Tue 29 · ~20:00", t:"road"}
+];
+document.getElementById("journey").innerHTML = journey.map(n => n.leg
+  ? `<div class="jl"><div class="ln"><span>${n.leg}</span></div><small>${n.label}</small></div>`
+  : `<div class="jn" style="${st(n.t)}"><div class="emo">${n.emo}</div><b>${n.code}</b><small>${n.name}</small><span class="nt">${n.tag}</span></div>`).join("");
+
+const SECS = [["road","🚗","Getting there"],["stay","🏨","Stay"],["bday","🎂","Birthday"],["days","🗓️","Day by day"],["places","🏖️","Places"],["food","🍽️","Food"],
+  ["far","🧭","How far"],["kit","🎒","Baby kit"],["help","🩺","If unwell"],["budget","💰","Budget"],["todo","✅","To do"],["docs","📄","Docs"]];
+document.getElementById("jump").innerHTML = SECS.map(([id, e, t]) => `<a href="#${id}" data-sec="${id}"><span class="ji" aria-hidden="true">${e}</span>${t}</a>`).join("");
+(() => {
+  const nav = document.getElementById("jump"), links = [...nav.querySelectorAll("a")];
+  const secs = links.map(a => document.getElementById(a.dataset.sec));
+  let cur = null;
+  const set = id => { if (id === cur) return; cur = id; links.forEach(a => { const on = a.dataset.sec === id; a.setAttribute("aria-current", on);
+    if (on) { const nr = nav.getBoundingClientRect(), ar = a.getBoundingClientRect(); nav.scrollTo({left: nav.scrollLeft + (ar.left - nr.left) - (nr.width - ar.width) / 2}); } }); };
+  const pick = () => { const y = innerHeight * 0.3; let best = secs[0]; for (const s of secs) if (s.getBoundingClientRect().top <= y) best = s; set(best.id); };
+  addEventListener("scroll", () => requestAnimationFrame(pick), {passive:true}); pick();
+})();
+
+/* ---------- getting there ---------- */
+const refField = (key, label, fixed) => fixed
+  ? `<div class="ref"><label>${label}</label><b>${fixed}</b><button type="button" class="copy" data-copy="${esc(fixed)}">${ic("copy")}<span>Copy</span></button></div>`
+  : `<div class="ref"><label for="n-${key}">${label}</label><input id="n-${key}" data-note="${key}" placeholder="Add a note" autocomplete="off" value="${esc(notes[key] || "")}"></div>`;
+document.getElementById("roadList").innerHTML = `
+  <div class="callout"><span class="ce">🚗</span><p><b>Assumed: driving from Bengaluru in your own car</b> (the hotel includes free parking). Going by bus, train or cab instead? Write it in the notes below and the day plans still work: just shift the arrival time.</p></div>
+  ${[
+    {d:"Sun 27 Dec", from:"Bengaluru", to:"Pondicherry", dep:"06:00", arr:"~13:00", km:"~310 km",
+     route:"Hosur → Krishnagiri → Tiruvannamalai → Villupuram → Pondicherry", q:HOTEL,
+     tips:["Leave at 6 in her pyjamas: she’ll likely sleep the first 2 hours.","Breakfast and clean toilets at A2B Krishnagiri on the highway (~1 h 45 m in).","Stop every 2 hours for 15 minutes: diaper, snack, stretch.","Keep the car seat on the shaded side; carry a window sunshade."]},
+    {d:"Tue 29 Dec", from:"Auroville", to:"Bengaluru", dep:"~13:30", arr:"~20:00", km:"~320 km",
+     route:"Auroville → Tindivanam → Tiruvannamalai → Krishnagiri → Bengaluru", q:"Bengaluru",
+     tips:["Leave right after lunch so the first 2 hours are her nap.","Tea and snack stop around Tiruvannamalai (~16:00).","Dinner on the road around Krishnagiri, or pack it from Auroville Bakery.","Year-end traffic into Bengaluru after 18:00: budget an extra hour."]}
+  ].map((r, i) => `<div class="ticket" style="${st("road")}">
+    <div class="eyebrow"><span>${r.d}</span><span class="cd">${r.km}</span></div>
+    <div class="legline">${r.from} <span aria-hidden="true">→</span> ${r.to} <span class="tm">${r.dep} – ${r.arr}</span></div>
+    <div class="pills"><span class="pill hl">🛣️ ${r.route}</span></div>
+    <div class="tnote"><ul>${r.tips.map(t => `<li>${t}</li>`).join("")}</ul></div>
+    ${refField("road" + i, "Notes")}
+    <div class="links">${chip(dir(r.q), "Directions")}</div>
+  </div>`).join("")}`;
+
+/* ---------- stay ---------- */
+document.getElementById("stayList").innerHTML = `<div class="ticket" style="${st("sea")}">
+  <div class="eyebrow"><span>Sun 27 → Tue 29 Dec · 2 nights</span><span class="cd" id="cancelCd"></span></div>
+  <div class="legline">RKN Grand Hotel <span class="tm">Premium Suite</span></div>
+  <span class="status ok" style="grid-column:2;grid-row:2">Booked</span>
+  <div class="tnote" style="color:var(--ink)">76A/78 Anna Salai, Pondicherry 605001 · 2 adults + 1 child · 1 room</div>
+  <div class="pills">
+    <span class="pill hl">🍳 Breakfast</span><span class="pill hl">🅿️ Parking</span><span class="pill hl">💧 Drinking water</span><span class="pill hl">📶 Wi-Fi</span><span class="pill hl">⚡ Express check-in</span>
+  </div>
+  <div class="pay"><b>₹500</b><span>cleaning fee, paid at the hotel. Breakfast for children may also be billed at the hotel: ask at check-in.</span></div>
+  ${refField("bookingId", "Agoda booking ID")}
+  <div class="tnote"><b style="color:var(--ink)">Call the hotel before you leave and ask for:</b><ul>
+    <li>A baby cot (or bed rails) in the suite, and a kettle for bottles</li>
+    <li>Early check-in on Sunday (you arrive ~13:00), and late check-out on Tuesday</li>
+    <li>A quiet room away from the lift and road, for naps</li>
+    <li>Whether they can set up a small birthday decoration in the room on the night of the 27th</li>
+  </ul></div>
+  <div class="tnote">Anna Salai is in the town centre, about 2 km (8 minutes) west of the Promenade and White Town. Park at the hotel and take an auto into White Town in the evening: parking there is hard in the holiday week.</div>
+  ${refField("hotel", "Hotel phone / notes")}
+  <div class="links">${chip(maps(HOTEL), "Open in Maps")}${chip(dir(HOTEL), "Directions")}<a class="chip" href="docs/agoda-rkn-grand.pdf" target="_blank">📄 Confirmation</a></div>
+</div>`;
+(() => { const d = Math.round((Date.parse("2026-12-26") - Date.parse(istDate())) / 864e5);
+  document.getElementById("cancelCd").textContent = d > 0 ? `Free cancellation for ${d} more day${d > 1 ? "s" : ""}` : "Non-refundable now"; })();
+
+/* ---------- birthday ---------- */
+document.getElementById("bdayBox").innerHTML = `<div class="bday">
+  <h3>Monday 28 Dec: turning two 🎉</h3>
+  <div class="bname"><label for="kidName">Her name, for the page:</label><input id="kidName" placeholder="Name" value="${esc(notes.kid || "")}" autocomplete="off"></div>
+  <div class="bgrid">
+    <div class="bcol"><b>🌅 Morning surprise</b><p>Put up the balloons, the banner and a number “2” in the suite after she falls asleep on Sunday. She wakes up to it; video-call the grandparents at breakfast.</p></div>
+    <div class="bcol"><b>🏖️ Her day out</b><p>Sandcastles at Eden Beach, the clean Blue Flag beach, from 9:00 to 11:30, before the sun gets strong. A long nap after lunch, so the evening isn’t a meltdown.</p></div>
+    <div class="bcol"><b>🎂 Cake</b><p>Cut it at 16:30 in the suite: she’s rested, the light is soft and nobody is rushing. Order a small cake (½ kg is plenty) on Saturday for Monday pick-up. Ask for less cream and no fondant if she’ll eat it.</p>
+      <ul><li>Zuka, Mission Street (chocolate and dessert café)</li><li>Baker Street, Rue Bussy (French bakery)</li></ul></div>
+    <div class="bcol"><b>📸 Golden-hour photos</b><p>The mustard-yellow walls of White Town at 16:45–17:30: Rue Romain Rolland, Rue Suffren and around the French Institute. Take the stroller, then walk on to the Promenade for balloons and gelato.</p></div>
+    <div class="bcol"><b>🍽️ Birthday dinner</b><p>Book a table for <b>18:30</b> (early, before she gets tired) and say it’s a 2nd birthday. Courtyard or garden seating so she can wander:</p>
+      <ul><li>Villa Shanti (courtyard)</li><li>Coromandel Café (garden)</li><li>Palais de Mahé (poolside courtyard)</li></ul></div>
+    <div class="bcol"><b>🎁 Pack for the day</b><ul><li>Birthday outfit + a spare</li><li>Candles, a “2” topper, a knife and paper plates</li><li>Balloons, a banner and a pump</li><li>A small gift to open at breakfast</li></ul></div>
+  </div>
+  <div class="links" style="margin-top:14px">${chip(maps("Zuka Pondicherry Mission Street"), "Zuka")}${chip(maps("Baker Street Pondicherry"), "Baker Street")}${chip(maps("Villa Shanti Pondicherry"), "Villa Shanti")}${chip(maps("Coromandel Cafe Pondicherry"), "Coromandel Café")}${chip(maps("Palais de Mahe Pondicherry"), "Palais de Mahé")}</div>
+</div>`;
+document.getElementById("kidName").addEventListener("input", e => { notes.kid = e.target.value; save("pdy-notes", notes); window.drawCount(); });
+
+/* ---------- weather ---------- */
+const WX_DAYS = [["2026-12-27","Sun 27","road"],["2026-12-28","Mon 28","bday"],["2026-12-29","Tue 29","auro"]];
+const TYPICAL = {hi:29, lo:23, e:"⛅", p:"30%", rise:"06:25", set:"17:55"};
+const WMO = c => c === 0 ? "☀️" : c <= 2 ? "🌤️" : c === 3 ? "☁️" : c <= 48 ? "🌫️" : c <= 57 ? "🌦️" : c <= 67 ? "🌧️" : c <= 82 ? "🌦️" : "⛈️";
+let WX = {};
+const renderWx = live => {
+  document.getElementById("wxStrip").innerHTML = WX_DAYS.map(([d, lab, t], i) => {
+    const w = WX[d] || TYPICAL;
+    return `<a class="wxd" href="#day${i}" style="${st(t)}"><span class="dn">${lab} Dec</span><span class="we">${w.e}</span><span class="hl"><b>${w.hi}°</b> <span>${w.lo}°</span></span><span class="rp">☔ ${w.p}</span><span class="sun">🌅 ${w.rise} · 🌇 ${w.set}</span><span class="src ${WX[d] ? "fc" : ""}">${WX[d] ? "Forecast" : "Typical"}</span></a>`;
+  }).join("");
+  document.getElementById("wxNote").textContent = live
+    ? "Live forecast for Pondicherry. The sun rises over the sea here, so a 6:30 Promenade walk catches it."
+    : "Typical late-December weather: warm days, cool breezy evenings, the odd passing shower. The live forecast replaces it when you’re online.";
+  document.querySelectorAll(".dwx").forEach((el, i) => { const w = WX[WX_DAYS[i][0]] || TYPICAL; el.textContent = `${w.e} ${w.hi}°`; });
+};
+const loadWx = () => {
+  let cache = {}; try { cache = JSON.parse(localStorage.getItem("pdy-wx") || "{}"); } catch (e) {}
+  const use = data => { const d = data.daily; if (!d) return false;
+    d.time.forEach((t, i) => { WX[t] = {hi:Math.round(d.temperature_2m_max[i]), lo:Math.round(d.temperature_2m_min[i]), e:WMO(d.weather_code[i]),
+      p:(d.precipitation_probability_max[i] ?? 0) + "%", rise:d.sunrise[i].slice(11), set:d.sunset[i].slice(11)}; });
+    renderWx(true); return true; };
+  if (cache.d && Date.now() - cache.t < 3 * 3600e3 && use(cache.d)) return;
+  fetch("https://api.open-meteo.com/v1/forecast?latitude=11.93&longitude=79.83&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset&timezone=Asia%2FKolkata&start_date=2026-12-27&end_date=2026-12-29")
+    .then(r => r.ok ? r.json() : Promise.reject()).then(d => { if (use(d)) save("pdy-wx", {t:Date.now(), d}); })
+    .catch(() => { if (cache.d) use(cache.d); });
+};
+
+/* ---------- days ---------- */
+// stop: [time, emoji, title, detail, maps query, flags]  flags: "nap" | "alt"
+const days = [
+  {d:"Sun 27 Dec", t:"road", tag:"Drive + first beach evening", date:"2026-12-27",
+   sum:"Early start while she sleeps, lunch in town, check in and nap, then a car-free sunset stroll on the Promenade.",
+   rhythm:[["rd",7],["rf",1],["rs",2.5],["rp",3.5],["rf",1]],
+   todo:[["Load the car seat, stroller and snack bag the night before"],["Pyjamas on, carry her straight to the car at 6"],["Ask at reception: cot, kettle, birthday decoration for tonight"],["Put up the balloons after she sleeps 🎈"]],
+   stops:[
+    ["06:00","🚗","Leave Bengaluru","She sleeps the first stretch. Hosur road before the traffic.","Hosur Road Bengaluru"],
+    ["07:45","🍳","Breakfast: A2B, Krishnagiri","Idli, dosa and clean toilets on the highway. Diaper change and a run around.","Adyar Ananda Bhavan Krishnagiri"],
+    ["10:15","🛑","Stretch stop near Tiruvannamalai","15 minutes: snack, water, change. Don’t detour into town; it’s busy.","Tiruvannamalai bypass"],
+    ["12:45","🍛","Lunch: Surguru, Mission Street","Quick South Indian vegetarian; easy, soft food for her.","Surguru Restaurant Mission Street Pondicherry"],
+    ["13:45","🏨","Check in at RKN Grand","Unpack the nap kit first: blackout, white noise, her blanket.",HOTEL],
+    ["14:00","😴","Nap","Everyone rests. 2 hours of quiet after the drive.",HOTEL,"nap"],
+    ["16:30","🌳","Bharathi Park","Shady park with lawns and the white Aayi Mandapam. Room to run after the car.","Bharathi Park Pondicherry"],
+    ["17:30","🌊","Promenade Beach walk","Goubert Avenue is closed to vehicles in the evening, so the stroller rolls freely. Gandhi statue, the old lighthouse, sea breeze. Watch for rocks: no going in the water here.","Promenade Beach Pondicherry Gandhi Statue"],
+    ["18:30","🍦","Early dinner by the sea","Le Café on the Promenade, then gelato at GMT across the road.","Le Cafe Beach Road Pondicherry"],
+    ["19:30","🛏️","Back to the hotel, bedtime","Auto from the Promenade (~8 min). Then decorate the room for the morning.",HOTEL]
+   ]},
+  {d:"Mon 28 Dec", t:"bday", tag:"🎂 Her 2nd birthday", date:"2026-12-28",
+   sum:"Wake up to balloons, sandcastles at Eden Beach, a long nap, cake at 16:30, yellow-wall photos and an early birthday dinner.",
+   rhythm:[["rp",4],["rf",1],["rs",2.5],["rp",3],["rf",1.5]],
+   todo:[["Pick up the cake on the way back from the beach, or have it delivered"],["Confirm the 18:30 table"],["Charge the phone and camera for photos"],["Pack the sand toys, swimwear and a towel"]],
+   stops:[
+    ["07:00","🎈","Birthday wake-up","Balloons and the banner are already up. Gift at breakfast, video call with the grandparents.",HOTEL],
+    ["08:00","🍳","Hotel breakfast","Included in the booking.",HOTEL],
+    ["09:00","🏖️","Eden Beach, Chinna Veerampattinam","Blue Flag beach: clean sand, toilets, lifeguards. Bucket and spade, ankle-deep splashing only: the waves are strong. Back by 11:30, before the midday sun.","Eden Beach Chinna Veerampattinam Pondicherry"],
+    ["09:00","⛵","Plan B: Paradise Beach by boat","10-minute boat from Chunnambar Boat House. Fun, but queues can be long in the holiday week; check for a child-size life jacket.","Chunnambar Boat House Pondicherry","alt"],
+    ["12:00","🥞","Lunch: Café des Arts","Garden café in White Town: crêpes, sandwiches, juices. Collect the cake from Zuka nearby on the way.","Cafe des Arts Pondicherry"],
+    ["13:30","😴","Nap","The big one. 2–2½ hours so she enjoys her evening.",HOTEL,"nap"],
+    ["16:30","🎂","Cake cutting in the suite","Candles, “Happy birthday”, lots of photos. Rested child, soft light.",HOTEL],
+    ["17:00","📸","Golden-hour photos in White Town","Mustard-yellow walls and bougainvillea on Rue Romain Rolland and Rue Suffren.","Rue Romain Rolland Pondicherry"],
+    ["17:45","🌊","Promenade at sunset","Car-free sea front again, balloons in hand. Gelato at GMT.","Gelateria Montecatini Terme Pondicherry"],
+    ["18:30","🍽️","Birthday dinner","Villa Shanti, Coromandel Café or Palais de Mahé. Book ahead: it’s peak season.","Villa Shanti Pondicherry"],
+    ["20:00","🛏️","Bedtime","Happy, tired, two years old.",HOTEL]
+   ]},
+  {d:"Tue 29 Dec", t:"auro", tag:"Auroville + drive home", date:"2026-12-29",
+   sum:"A slow breakfast, check out, a stroller walk to the Matrimandir viewpoint, pizza under the trees, then home while she naps.",
+   rhythm:[["rp",2],["rf",1],["rp",2],["rf",1],["rd",6.5]],
+   todo:[["Check the room: chargers, her blanket, the bottle brush"],["Ask for late check-out if you want a slower morning"],["Settle the ₹500 cleaning fee"],["Buy bread and cookies at Auroville Bakery for the road"]],
+   stops:[
+    ["06:20","🌅","Optional: sunrise on the Promenade","Only if she’s up early. The sun comes up out of the sea.","Promenade Beach Pondicherry","alt"],
+    ["08:00","🍳","Breakfast and pack","Pay the cleaning fee, load the car.",HOTEL],
+    ["10:00","🚪","Check out","Drive north on the ECR to Auroville (~30 min).",HOTEL],
+    ["10:30","🌳","Auroville Visitors Centre","Shade, toilets, cafés and boutiques. Short film in the info centre.","Auroville Visitors Centre"],
+    ["11:00","🟠","Walk to the Matrimandir viewpoint","About 1 km each way on a paved, shaded path: easy with the stroller. Children can see the golden dome from the viewing point; the inner chamber is not for young children.","Matrimandir Viewing Point Auroville"],
+    ["11:00","☔","Plan B if it’s pouring","Skip the viewpoint walk: browse the covered Visitors Centre boutiques and café, have an early lunch and start home sooner. Late-December showers usually pass quickly.","Auroville Visitors Centre","alt"],
+    ["12:30","🍕","Lunch: Tanto Pizzeria","Wood-fired pizza in a big garden; space for her to roam.","Tanto Pizzeria Auroville"],
+    ["13:30","🚗","Drive home","She naps the first 2 hours. Stop around Tiruvannamalai for tea, Krishnagiri for dinner.","Bengaluru"],
+    ["20:00","🏠","Home","Bath, bed, birthday photos on the TV tomorrow.","Bengaluru"]
+   ]}
+];
+const RLEG = [["rd","var(--road)","Drive"],["rp","var(--c)","Out and about"],["rs","#4A4E7A","Nap"],["rf","var(--ville)","Meals"]];
+document.getElementById("dayList").innerHTML = days.map((x, di) => {
+  const tot = x.rhythm.reduce((a, r) => a + r[1], 0);
+  return `<article class="day" id="day${di}" style="${st(x.t)}">
+  <div class="dayhead"><h3>${x.d}</h3><span class="city">${x.tag}</span><span class="dwx"></span><button type="button" class="dtog" aria-expanded="false" aria-label="Show or hide ${x.d}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div>
+  <p class="daysum">${x.sum}</p>
+  <div class="dbody">
+    <div class="rhythm" aria-hidden="true">${x.rhythm.map(([k, v]) => `<i class="${k}" style="width:${v / tot * 100}%"></i>`).join("")}</div>
+    <div class="rleg">${RLEG.filter(([k]) => x.rhythm.some(r => r[0] === k)).map(([, c, l]) => `<span style="--k:${c}">${l}</span>`).join("")}</div>
+    <details class="dtodo"><summary>✅ To do (${x.todo.length})</summary><ul>${x.todo.map((t, i) => { const k = `d${di}-${i}`;
+      return `<li><label><input type="checkbox" data-k="${k}" ${ticks[k] ? "checked" : ""}><span>${t[0]}</span></label></li>`; }).join("")}</ul></details>
+    <ul class="stops">${x.stops.map(s => `<li class="${s[5] || ""}"><a class="row" href="${maps(s[4])}" target="_blank" rel="noopener">
+      <span class="t">${s[0]}</span><span class="k">${s[1]}</span><span class="n">${s[2]}<span class="d">${s[3]}</span></span><span class="go">${ic("ext")}</span></a></li>`).join("")}</ul>
+  </div></article>`; }).join("");
+const setDay = (a, open) => { a.classList.toggle("open", open); a.querySelector(".dtog").setAttribute("aria-expanded", open); };
+document.getElementById("dayList").addEventListener("click", e => {
+  if (e.target.closest(".dbody")) return;
+  const h = e.target.closest(".dayhead, .daysum"); if (!h) return;
+  const a = h.closest(".day"); setDay(a, !a.classList.contains("open"));
+});
+(() => { const t = istDate(); const i = days.findIndex(d => d.date === t);
+  document.querySelectorAll(".day").forEach((a, j) => setDay(a, j === (i >= 0 ? i : t < "2026-12-27" ? 0 : -1))); })();
+document.getElementById("dayAll").addEventListener("click", e => {
+  const all = [...document.querySelectorAll(".day")], anyClosed = all.some(a => !a.classList.contains("open"));
+  all.forEach(a => setDay(a, anyClosed)); e.currentTarget.textContent = anyClosed ? "Collapse all" : "Expand all";
+});
+document.addEventListener("click", e => { const w = e.target.closest("a.wxd"); if (w) { const t = document.querySelector(w.getAttribute("href")); if (t) setDay(t, true); } });
+renderWx(false); loadWx();
+
+/* ---------- places & food tabs ---------- */
+// [emoji, name, when/best time, note, tags(good)|tags(warn), maps query, status]
+const places = {
+  town:{name:"In town", t:"ville", items:[
+    ["🌊","Promenade Beach (Rock Beach)","Evenings 17:00–19:00 · free","1.5 km sea-front boulevard, closed to vehicles in the evening. Gandhi statue, old lighthouse, war memorial. Smooth for the stroller; rocks only, no sand or swimming.",["Stroller ✓","Car-free evenings","Breezy"],["No sand","Crowded on holidays"],"Promenade Beach Pondicherry","Day 1 & 2"],
+    ["🌳","Bharathi Park","Any time, best 16:30–18:00 · free","Big shady park in the heart of White Town with lawns, paths and the Aayi Mandapam monument. Perfect for running off energy.",["Shade","Stroller ✓","Lawns to run"],[],"Bharathi Park Pondicherry","Day 1"],
+    ["🌿","Botanical Garden","Mornings · small entry fee","Old French garden near the bus stand. A little toy train runs on some days: ask at the gate. Shaded, quiet, 6 minutes from the hotel.",["Shade","Toy train (some days)","Near hotel"],["Check timings"],"Botanical Garden Pondicherry","Spare"],
+    ["🏘️","White Town walk","16:45–17:30 for photos","Yellow walls, bougainvillea, the French Institute and colonial villas. Narrow footpaths: carrier is easier than the stroller in places.",["Photo spot"],["Narrow footpaths"],"White Town Pondicherry","Day 2"],
+    ["⛪","Sacred Heart Basilica","Christmas week · free","Gothic church with stained glass, decorated for Christmas. A short look-in: babies are fine, keep it quiet inside.",["Christmas lights"],["Keep quiet inside"],"Sacred Heart Basilica Pondicherry","Optional"]
+  ]},
+  beach:{name:"Sand beaches", t:"sea", items:[
+    ["🏖️","Eden Beach","9:00–11:30 · free","Blue Flag-certified beach at Chinna Veerampattinam, 20 minutes south. Clean sand, toilets, changing rooms, lifeguards. The best sandcastle beach for a toddler.",["Clean sand","Toilets","Lifeguards"],["Strong waves: ankle-deep only"],"Eden Beach Chinna Veerampattinam","Day 2"],
+    ["⛵","Paradise Beach","Go at opening · boat fee","A short boat across the backwaters from Chunnambar Boat House to a wide sandy beach. Lovely, but the ticket queue can take an hour in the holiday week.",["Boat ride","Wide sand"],["Long queues","Ask for a kids’ life jacket"],"Chunnambar Boat House Pondicherry","Plan B"],
+    ["🏄","Serenity Beach","Early morning","North of town at Kottakuppam: sand, surfers and cafés. Rough sea and patchy facilities; nice for a coffee and a look.",["Sand","Cafés nearby"],["Rough sea","Few toilets"],"Serenity Beach Pondicherry","Optional"]
+  ]},
+  out:{name:"Short drives", t:"auro", items:[
+    ["🟠","Auroville and the Matrimandir viewpoint","10:00–13:00 · free","Visitors Centre with shade and toilets, then a paved 1 km walk to see the golden Matrimandir. Easy with a stroller. The inner chamber isn’t for young children.",["Stroller ✓","Shade","Toilets"],["Walk ~2 km total"],"Auroville Visitors Centre","Day 3"],
+    ["🦆","Ousteri Lake","Early morning · boating fee","Bird sanctuary lake 25 minutes west. Pedal or motor boats and lots of water birds. Only if she’s into ducks and you have a spare morning.",["Birds","Boating"],["Little shade"],"Ousteri Lake Pondicherry","Spare"]
+  ]}
+};
+const food = {
+  town:{name:"White Town", t:"ville", items:[
+    ["🥞","Café des Arts","Breakfast and lunch","Garden café in an old villa: crêpes, sandwiches, juices. Relaxed and roomy.",["Garden","Easy food"],[],"Cafe des Arts Pondicherry","Day 2 lunch",true],
+    ["🍫","Zuka","Desserts · cake orders","Chocolate and dessert café on Mission Street. Order the birthday cake here.",["Cake orders"],[],"Zuka Pondicherry","Cake",true],
+    ["🥐","Baker Street","Breakfast · snacks","French bakery: croissants, quiche, cakes. Another birthday-cake option.",["Bakery"],[],"Baker Street Pondicherry","Snacks",true],
+    ["🍦","Gelateria Montecatini Terme (GMT)","Evenings","Italian gelato opposite the Promenade. A birthday must.",["Ice cream"],["Queue on holidays"],"Gelateria Montecatini Terme Pondicherry","Day 1 & 2",true],
+    ["🌿","Coromandel Café","Lunch · dinner","Leafy garden café with a boutique. Good for the birthday dinner.",["Garden"],["Book ahead"],"Coromandel Cafe Pondicherry","Birthday option",true],
+    ["🕯️","Villa Shanti","Dinner","Courtyard restaurant in a heritage hotel. Book 18:30 and mention the birthday.",["Courtyard"],["Book ahead"],"Villa Shanti Pondicherry","Birthday option",true],
+    ["🌊","Le Café","All day","Right on the Promenade, sea view and simple food. Very busy at sunset.",["Sea view"],["Busy"],"Le Cafe Beach Road Pondicherry","Day 1 dinner",true]
+  ]},
+  near:{name:"Near the hotel", t:"sea", items:[
+    ["🍛","Surguru","All day","Pure-vegetarian South Indian: idli, dosa, curd rice. Reliable for her meals.",["Soft food","Quick"],[],"Surguru Restaurant Mission Street Pondicherry","Day 1 lunch",true],
+    ["🥘","Adyar Ananda Bhavan (A2B)","All day","Vegetarian chain with sweets and snacks; familiar and fast.",["Quick","Sweets"],[],"Adyar Ananda Bhavan Pondicherry","Any time",true]
+  ]},
+  auro:{name:"Auroville", t:"auro", items:[
+    ["🍕","Tanto Pizzeria","Lunch","Wood-fired pizza in a big garden with room for kids to wander.",["Garden","Kids like it"],[],"Tanto Pizzeria Auroville","Day 3 lunch",true],
+    ["🥖","Auroville Bakery","Morning","Bread, cookies and cakes; stock up for the drive home.",["Road snacks"],[],"Auroville Bakery Kuilapalayam","Day 3",true]
+  ]}
+};
+const placeCard = (p, t) => `<div class="place" style="${st(t)}">
+  <div class="ico">${p[0]}</div><h3>${p[1]}${p[7] ? '<span class="vdot" title="Good vegetarian choice"></span>' : ""}</h3><span class="status ${/Day|Cake|Birthday|Snacks/.test(p[6]) ? "ok" : "todo"}">${p[6]}</span>
+  <div class="when">${p[2]}</div>
+  <div class="note">${p[3]}</div>
+  <div class="vibes">${p[4].map(v => `<i class="good">${v}</i>`).join("")}${p[5].map(v => `<i class="warn">${v}</i>`).join("")}</div>
+  <div class="links">${chip(maps(p.q), "Open in Maps")}${chip(dir(p.q), "Directions")}</div>
+</div>`;
+const tabs = (tabsId, listId, data, unit) => {
+  const tb = document.getElementById(tabsId), list = document.getElementById(listId);
+  const show = k => { tb.querySelectorAll(".ptab").forEach(b => b.setAttribute("aria-selected", b.dataset.k === k)); list.innerHTML = data[k].items.map(p => placeCard(p, data[k].t)).join(""); };
+  tb.innerHTML = Object.entries(data).map(([k, v]) => `<button class="ptab" role="tab" data-k="${k}" style="--c:${T[v.t].c}">${v.name}<small>${v.items.length} ${unit}</small></button>`).join("");
+  tb.addEventListener("click", e => { const b = e.target.closest(".ptab"); if (b) show(b.dataset.k); });
+  show(Object.keys(data)[0]);
+};
+// normalise item arrays into objects with .q so placeCard stays simple
+const norm = data => { Object.values(data).forEach(g => g.items = g.items.map(a => { const o = [a[0], a[1], a[2], a[3], a[4], a[5], a[7], a[8]]; o.q = a[6]; return o; })); return data; };
+tabs("ptabs", "plist", norm(places), "places");
+tabs("ftabs", "flist", norm(food), "spots");
+
+/* ---------- how far ---------- */
+const FAR = [
+  ["🌿","Botanical Garden","1.5 km","6 min","W","Botanical Garden Pondicherry"],
+  ["🍛","Surguru, Mission Street","1.5 km","6 min","E","Surguru Restaurant Mission Street Pondicherry"],
+  ["🌳","Bharathi Park","2 km","8 min","E","Bharathi Park Pondicherry"],
+  ["🌊","Promenade Beach","2 km","8 min","E","Promenade Beach Pondicherry"],
+  ["🏥","JIPMER (24-h emergency)","5 km","15 min","NW","JIPMER Emergency Pondicherry"],
+  ["🏄","Serenity Beach","7 km","20 min","N","Serenity Beach Pondicherry"],
+  ["⛵","Chunnambar Boat House","8 km","20 min","S","Chunnambar Boat House Pondicherry"],
+  ["🏖️","Eden Beach","9 km","20 min","S","Eden Beach Chinna Veerampattinam"],
+  ["🦆","Ousteri Lake","10 km","25 min","W","Ousteri Lake Pondicherry"],
+  ["🏥","PIMS hospital, Kalapet","10 km","25 min","N","Pondicherry Institute of Medical Sciences"],
+  ["🟠","Auroville Visitors Centre","12 km","30 min","N","Auroville Visitors Centre"]
+];
+document.getElementById("farList").innerHTML = `<ul class="stops far" style="${st("sea")}">${FAR.map(f => `<li><a class="row" href="${dir(f[5])}" target="_blank" rel="noopener">
+  <span class="km">${f[2]}<small>${f[3]}</small></span><span class="k">${f[0]}</span><span class="n">${f[1]}<span class="dirtag">${f[4]}</span></span><span class="go">${ic("ext")}</span></a></li>`).join("")}</ul>`;
+
+/* ---------- baby kit ---------- */
+const KIT = [
+  ["🚗 Car and outings", ["Car seat, fitted the night before","Light stroller","Baby carrier (for White Town and the beach)","Window sunshades","Changing mat and a disposable-bag roll","Small cooler bag for milk and fruit"]],
+  ["🧷 Diapers and bath", ["Diapers: about 8 a day + 6 spare (~30)","Swim diapers × 3 for the beach","Wipes × 2 packs","Rash cream","Baby wash and a small towel","Potty seat, if she’s training"]],
+  ["☀️ Sun, sand and bugs", ["Baby-safe sunscreen (SPF 30+, mineral)","Sun hat with a strap","Swimsuit and a quick-dry towel","Bucket, spade and moulds","Baby-safe mosquito repellent / patches","Light full-sleeve tops and pants for evenings"]],
+  ["🍼 Food", ["Milk or formula + a flask of hot water","Sippy cup and a water bottle","Bowl, spoon and bibs","Snacks: fruit, puffs, biscuits, dates","Bottle brush and a little dish soap"]],
+  ["🩹 Medicines (ask your paediatrician)", ["Fever medicine and the dropper/syringe","ORS sachets","Thermometer","Saline nose drops","Band-aids and antiseptic","Her regular medicines, if any"]],
+  ["😴 Sleep", ["Her blanket and favourite toy","White-noise app downloaded","Night light","Travel blackout sheet or clips for curtains","2 changes of clothes per day + 1 extra"]],
+  ["🎂 Birthday", ["Birthday outfit + spare","Balloons, banner, pump and tape","Number “2” candle / topper","Small gift for the morning","Paper plates, napkins and a cake knife"]]
+];
+const kitHtml = () => KIT.map(([h, items], gi) => `<ul class="todo"><li class="tphase"><b>${h}</b></li>${items.map((it, i) => { const k = `kit${gi}-${i}`;
+  return `<li><label><input type="checkbox" data-k="${k}" ${ticks[k] ? "checked" : ""}><span><span class="n">${it}</span></span></label></li>`; }).join("")}</ul>`).join("");
+document.getElementById("kitList").innerHTML = kitHtml();
+
+/* ---------- help ---------- */
+document.getElementById("helpList").innerHTML = `
+  <div class="callout"><span class="ce">🚑</span><p><b>Emergency: dial 108</b> for an ambulance (free, anywhere in Puducherry and Tamil Nadu). Save your paediatrician’s WhatsApp number before you leave.</p></div>
+  ${[
+    ["🏥","JIPMER","Large government hospital with a 24-hour emergency and a paediatrics department. 15 minutes from the hotel.","JIPMER Emergency Pondicherry"],
+    ["🏥","Pondicherry Institute of Medical Sciences (PIMS)","Private hospital on the ECR at Kalapet, on the way to Auroville. 25 minutes.","Pondicherry Institute of Medical Sciences"],
+    ["💊","Pharmacies near the hotel","Anna Salai and Mission Street have several. Tap to see which are open now.","pharmacy near Anna Salai Pondicherry"],
+    ["👶","Paediatricians near you","Tap to see clinics and their hours.","pediatrician near Anna Salai Pondicherry"]
+  ].map(h => `<div class="place" style="${st("bday")}"><div class="ico">${h[0]}</div><h3>${h[1]}</h3><span></span><div class="note">${h[2]}</div><div class="links">${chip(maps(h[3]), "Open in Maps")}${chip(dir(h[3]), "Directions")}</div></div>`).join("")}
+  <div class="ticket" style="${st("bday")}"><div class="eyebrow">Your numbers</div>${refField("doc", "Paediatrician")}${refField("ins", "Health insurance")}</div>`;
+
+/* ---------- budget ---------- */
+const BUDGET = [
+  ["RKN Grand, 2 nights, Premium Suite","Paid on Agoda. Breakfast, parking and water included.",null,"ok"],
+  ["Cleaning fee","Pay at the hotel.",500,"todo"],
+  ["Fuel","~720 km round trip with local drives, ~14 km/l.",5200,"est"],
+  ["Tolls","Both ways.",1000,"est"],
+  ["Autos and parking in White Town","",600,"est"],
+  ["Meals and snacks","Lunches, dinners, coffee; breakfast is included.",6000,"est"],
+  ["Birthday cake","½ kg from Zuka or Baker Street.",1500,"est"],
+  ["Birthday dinner","",3000,"est"],
+  ["Decorations and a small gift","",1000,"est"],
+  ["Gelato, beach and boat extras","",800,"est"],
+  ["Souvenirs and shopping","",2000,"est"],
+  ["Buffer","Medicines, a missed item, a late checkout.",2000,"est"]
+];
+const tot = BUDGET.reduce((a, b) => a + (b[2] || 0), 0);
+document.getElementById("budgetList").innerHTML = `<div class="bcard">${BUDGET.map(([l, d, a, s]) => `<div class="brow st-${s === "ok" ? "ok" : s === "todo" ? "todo" : "est"}"><span class="l">${l}</span>${d ? `<span class="d">${d}</span>` : ""}
+  <span class="a">${a == null ? "—" : inr(a)}<span class="bst ${s}">${s === "ok" ? "Paid" : s === "todo" ? "To pay" : "Estimate"}</span></span></div>`).join("")}</div>
+  <div class="grand"><span class="l">Still to spend</span><span class="a">~${inr(tot)}</span><span class="d">Everything except the hotel, which is already paid. Rough figures; fuel at ~₹103 a litre.</span></div>`;
+
+/* ---------- to do ---------- */
+const TODO = [
+  ["Before Sat 26 Dec", "Free cancellation ends on the 26th", [
+    ["Call RKN Grand","Cot, kettle, quiet room, early check-in, birthday decoration. Save their number above."],
+    ["Order the birthday cake","Zuka or Baker Street, ½ kg, pick-up Mon 28 around 12:00."],
+    ["Book the birthday dinner","18:30 on Mon 28, garden or courtyard, mention it’s a 2nd birthday."],
+    ["Get the car ready","Tyres, AC, FASTag balance, fuel the night before."],
+    ["Buy balloons, a banner, a “2” candle and a small gift",""],
+    ["Download offline Google Maps for Pondicherry and the route",""]
+  ]],
+  ["Sat 26 Dec", "Pack day", [
+    ["Pack the baby kit","Use the checklist above."],
+    ["Fit the car seat and load the stroller",""],
+    ["Pack a separate car bag","Diapers, wipes, snacks, water, a change of clothes, her toy."],
+    ["Carry the lead guest’s photo ID with address","The hotel needs it at check-in; it must match the booking name."]
+  ]]
+];
+document.getElementById("todoList").innerHTML = TODO.map(([h, s, items], gi) => `<li class="tphase"><b>${h}</b><span>${s}</span></li>${items.map(([n, x], i) => { const k = `todo${gi}-${i}`;
+  return `<li><label><input type="checkbox" data-k="${k}" ${ticks[k] ? "checked" : ""}><span><span class="n">${n}</span>${x ? `<span class="x">${x}</span>` : ""}</span></label></li>`; }).join("")}`).join("");
+
+/* ---------- docs ---------- */
+document.getElementById("docList").innerHTML = `<a class="doc" href="docs/agoda-rkn-grand.pdf" target="_blank"><span class="di">🏨</span><span class="dt"><b>RKN Grand Hotel: Agoda confirmation</b><small>27–29 Dec · Premium Suite</small></span><span class="do">Open PDF ↗</span></a>`;
+
+/* ---------- online copy: the PDF stays on the Mac ---------- */
+if (!/^(file:|http:\/\/(127\.0\.0\.1|localhost))/.test(location.href)) {
+  document.querySelectorAll('a[href^="docs/"]').forEach(a => a.classList.contains("doc")
+    ? a.outerHTML = `<div class="doc"><span class="di">🏨</span><span class="dt"><b>RKN Grand Hotel: Agoda confirmation</b><small>Kept off the web. Open it from your Mac, the Agoda app, or the confirmation email.</small></span></div>`
+    : a.remove());
+}
+
+/* ---------- progress, ticks, notes, copy ---------- */
+const prog = (id, scope) => {
+  const boxes = [...document.querySelectorAll(`#${scope} input[type=checkbox]`)], n = boxes.filter(b => b.checked).length;
+  document.getElementById(id).innerHTML = `<span class="bar"><i style="width:${boxes.length ? n / boxes.length * 100 : 0}%"></i></span><span>${n} of ${boxes.length} done</span>`;
+};
+const progAll = () => { prog("kitProg", "kitList"); prog("todoProg", "todoList"); };
+progAll();
+document.addEventListener("change", e => {
+  const k = e.target.dataset && e.target.dataset.k; if (!k) return;
+  e.target.checked ? ticks[k] = 1 : delete ticks[k]; save("pdy-ticks", ticks); progAll();
+});
+document.addEventListener("input", e => { const k = e.target.dataset && e.target.dataset.note; if (k == null) return; notes[k] = e.target.value; save("pdy-notes", notes); });
+document.getElementById("kitReset").addEventListener("click", () => {
+  Object.keys(ticks).filter(k => k.startsWith("kit")).forEach(k => delete ticks[k]); save("pdy-ticks", ticks);
+  document.getElementById("kitList").innerHTML = kitHtml(); progAll();
+});
+document.addEventListener("click", e => {
+  const b = e.target.closest(".copy"); if (!b) return;
+  navigator.clipboard && navigator.clipboard.writeText(b.dataset.copy).then(() => { b.classList.add("done"); b.querySelector("span").textContent = "Copied"; setTimeout(() => { b.classList.remove("done"); b.querySelector("span").textContent = "Copy"; }, 1500); });
+});
+</script>
+</body>
+</html>
